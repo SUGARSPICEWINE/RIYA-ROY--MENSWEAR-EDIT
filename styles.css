@@ -19,3 +19,7 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
 .contact-email-address{display:block;width:max-content;margin-top:10px;padding:5px 0 10px;border-bottom:1px solid #b8b1a6;color:#6d6a62;font-size:12px;letter-spacing:.04em}.contact-email-address:hover{color:var(--ink)}.puzzle-thumb svg{width:92px;height:92px;overflow:visible;filter:drop-shadow(0 7px 9px rgba(41,41,35,.12))}
+
+/* Header brand lockup */
+.brand-lockup{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1}.wordmark{font-size:27px;letter-spacing:.15em;font-weight:600}.brand-subtitle{margin-top:6px;font-size:8px;letter-spacing:.22em;color:#77736b;font-weight:500}.logo-thumb{position:relative;flex-direction:column;gap:0;color:#81796d}.logo-thumb span{font-family:var(--serif);font-size:43px;letter-spacing:.04em;line-height:1}.logo-thumb i{font-style:normal;font-size:19px;color:#b86f5e;margin-top:4px}.draw-thumb svg{width:180px;height:130px;max-width:90%;filter:drop-shadow(0 6px 8px rgba(41,41,35,.08))}
+@media(max-width:760px){.wordmark{font-size:23px}.brand-subtitle{font-size:7px}}
