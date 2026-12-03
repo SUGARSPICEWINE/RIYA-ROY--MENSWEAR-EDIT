@@ -23,3 +23,27 @@
 /* Header brand lockup */
 .brand-lockup{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1}.wordmark{font-size:27px;letter-spacing:.15em;font-weight:600}.brand-subtitle{margin-top:6px;font-size:8px;letter-spacing:.22em;color:#77736b;font-weight:500}.logo-thumb{position:relative;flex-direction:column;gap:0;color:#81796d}.logo-thumb span{font-family:var(--serif);font-size:43px;letter-spacing:.04em;line-height:1}.logo-thumb i{font-style:normal;font-size:19px;color:#b86f5e;margin-top:4px}.draw-thumb svg{width:180px;height:130px;max-width:90%;filter:drop-shadow(0 6px 8px rgba(41,41,35,.08))}
 @media(max-width:760px){.wordmark{font-size:23px}.brand-subtitle{font-size:7px}}
+
+/* Fashion history facts bulletin board */
+.history-facts{padding-top:105px;background:#f0eee8}
+.facts-bulletin{position:relative;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;text-align:left;width:100%;min-height:310px;padding:42px 7%;overflow:hidden;border:12px solid #b8a58c;background-color:#c9b99f;background-image:radial-gradient(rgba(77,64,49,.13) .7px,transparent .7px);background-size:8px 8px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 12px 28px rgba(52,44,34,.10);cursor:pointer;color:#38352f;transition:transform .25s,box-shadow .25s}
+.facts-bulletin:hover{transform:translateY(-3px);box-shadow:inset 0 0 0 2px rgba(255,255,255,.35),0 18px 34px rgba(52,44,34,.15)}
+.bulletin-pin{position:absolute;top:16px;width:13px;height:13px;border-radius:50%;background:#a65f4d;box-shadow:inset -2px -2px 3px rgba(0,0,0,.2),0 2px 3px rgba(0,0,0,.2)}
+.pin-one{left:22px}.pin-two{right:22px;background:#6d8372}
+.bulletin-kicker{font-size:9px;letter-spacing:.2em;color:#6b5d4c}
+.bulletin-title{font-family:var(--serif);font-size:clamp(58px,10vw,118px);line-height:.83;letter-spacing:-.06em;margin:18px 0;color:#37352f}
+.bulletin-title em{font-weight:400;color:#9b604f}
+.bulletin-sticker{position:absolute;right:12%;top:50%;transform:translateY(-50%) rotate(8deg);display:grid;place-content:center;width:118px;height:118px;border-radius:50%;background:#d9b36f;color:#4e4335;text-align:center;font-family:var(--serif);font-size:19px;line-height:1.1;box-shadow:0 5px 12px rgba(0,0,0,.12)}
+.bulletin-instruction{font-size:9px;letter-spacing:.16em;color:#625747}.bulletin-instruction b{font-size:16px;margin-left:10px}
+.facts-board{margin-top:28px;padding:30px;background:#fff;border:1px solid var(--line);box-shadow:0 12px 30px rgba(41,41,35,.06)}
+.facts-board-head{display:flex;justify-content:space-between;align-items:end;gap:20px;padding-bottom:22px;border-bottom:1px solid var(--line);margin-bottom:22px}
+.facts-board-head .eyebrow{margin-bottom:7px}.facts-board-head h3{font-family:var(--serif);font-size:clamp(25px,4vw,40px);font-weight:400;margin:0;line-height:1.1}
+.facts-close{border:1px solid var(--line);background:#fff;padding:9px 13px;font-size:9px;letter-spacing:.13em;cursor:pointer;white-space:nowrap}
+.facts-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.fact-card{display:grid;grid-template-columns:minmax(110px,42%) 1fr;gap:16px;align-items:center;padding:12px;background:#faf9f6;border:1px solid #eeece6;min-width:0}
+.fact-card>img{width:100%;height:100%;min-height:150px;max-height:220px;object-fit:cover;background:#e9e5dc}
+.fact-copy>span{font-size:8px;letter-spacing:.15em;color:var(--accent)}
+.fact-copy h4{font-family:var(--serif);font-size:clamp(17px,1.8vw,22px);line-height:1.15;font-weight:400;margin:7px 0}
+.fact-copy p{font-size:11px;line-height:1.65;color:#716e65;margin:0}
+@media(max-width:850px){.facts-grid{grid-template-columns:1fr}.fact-card{grid-template-columns:minmax(125px,36%) 1fr}.facts-board{padding:20px}.facts-bulletin{min-height:270px}.bulletin-sticker{right:9%;width:95px;height:95px;font-size:16px}}
+@media(max-width:520px){.facts-bulletin{min-height:245px;padding:30px 7%;border-width:8px}.bulletin-title{font-size:68px}.bulletin-sticker{right:7%;top:52%;width:75px;height:75px;font-size:13px}.bulletin-kicker,.bulletin-instruction{font-size:7px}.facts-board{padding:14px}.facts-board-head{align-items:start}.facts-board-head h3{font-size:25px}.fact-card{grid-template-columns:1fr;gap:9px}.fact-card>img{height:170px;min-height:0;max-height:none;object-fit:cover}.fact-copy h4{font-size:21px}}
