@@ -50,7 +50,8 @@ function downloadCanvas(c,name){let a=document.createElement('a');a.download=nam
 // Interactive fashion-history bulletin board
 const factsTrigger=$('#openFacts'),factsBoard=$('#factsBoard'),factsClose=$('#closeFacts');
 if(factsTrigger&&factsBoard){factsTrigger.addEventListener('click',()=>{factsBoard.classList.remove('hidden');factsTrigger.setAttribute('aria-expanded','true');factsBoard.scrollIntoView({behavior:'smooth',block:'start'})});factsClose?.addEventListener('click',()=>{factsBoard.classList.add('hidden');factsTrigger.setAttribute('aria-expanded','false');factsTrigger.focus()})}
-\n// Optional Supabase connection for public, moderated visitor feedback and art.
+
+// Optional Supabase connection for public, moderated visitor feedback and art.
 let db=null;try{let cfg=window.PORTFOLIO_CONFIG||{};if(cfg.supabaseUrl&&cfg.supabaseAnonKey&&window.supabase)db=window.supabase.createClient(cfg.supabaseUrl,cfg.supabaseAnonKey)}catch(e){}
 let chosenRating=0;$$('[data-star]').forEach(b=>b.onclick=()=>{chosenRating=Number(b.dataset.star);$$('[data-star]').forEach(x=>{x.textContent=Number(x.dataset.star)<=chosenRating?'★':'☆';x.setAttribute('aria-checked',Number(x.dataset.star)===chosenRating?'true':'false')})});
 function showFeedback(rows){let list=$('#feedbackList');if(!rows?.length){list.innerHTML='<p class="empty-state">Your note could be the first on the wall.</p>';$('#averageRating').textContent='—';$('#ratingCount').textContent='0';return}let avg=rows.reduce((s,r)=>s+r.rating,0)/rows.length;$('#averageRating').textContent=avg.toFixed(1);$('#ratingCount').textContent=rows.length;list.innerHTML=rows.map(r=>`<article class="feedback-item"><strong>${escapeHTML(r.name||'Anonymous')}</strong><span class="stars">${'★'.repeat(r.rating)}${'☆'.repeat(5-r.rating)}</span><p>${escapeHTML(r.comment)}</p></article>`).join('')}
